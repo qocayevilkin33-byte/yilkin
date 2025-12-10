@@ -1,0 +1,234 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.team-section {
+  padding: 80px 0;
+  background-color: white;
+}
+.team-section .container {
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.team-section p {
+  text-align: center;
+  font-size: 14px;
+  letter-spacing: 2px;
+  color: gray;
+  margin-bottom: 10px;
+}
+.team-section .section-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 50px;
+  color: black;
+}
+.team-section .team-grid {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  width: 100%;
+}
+.team-section .team-grid .team-member {
+  width: 30%;
+  background: white;
+  padding: 20px;
+  box-shadow: 0px 4px 18px black 0, 0, 0, 0.08;
+  text-align: center;
+  border-radius: 4px;
+}
+.team-section .team-grid .team-member .member-photo img {
+  width: 180px;
+  height: 180px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  margin-bottom: 20px;
+}
+.team-section .team-grid .team-member .member-info .member-name {
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: grey;
+}
+.team-section .team-grid .team-member .member-info .member-role {
+  font-size: 15px;
+  color: gray;
+  margin-bottom: 15px;
+}
+.team-section .team-grid .team-member .member-info .member-desc {
+  font-size: 14px;
+  line-height: 22px;
+  color: gray;
+}
+
+#services {
+  width: 100%;
+  margin-bottom: 120px;
+}
+#services .services_text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 30px;
+  margin-bottom: 32px;
+}
+#services .services_text p {
+  color: grey;
+}
+#services .services_text h3 {
+  font-size: 20px;
+}
+#services .services_cards {
+  width: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 0 auto;
+  gap: 30px;
+}
+#services .services_cards .services_card {
+  width: 30%;
+}
+#services .services_cards .services_card i {
+  color: orangered;
+  font-size: 30px;
+}
+#services .services_cards .services_card h3 {
+  font-size: 20px;
+  color: grey;
+  margin-bottom: 12px;
+}
+#services .services_cards .services_card p {
+  font-size: 20px;
+  color: grey;
+  margin-bottom: 12px;
+}
+#services .services_cards .services_card button {
+  border: 2px solid white;
+  font-size: 17px;
+  color: orangered;
+}
+
+#products {
+  width: 100%;
+  display: flex;
+  text-align: center;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+}
+#products .text span {
+  font-size: 16px;
+  color: grey;
+  margin-bottom: 15px;
+}
+#products .text h4 {
+  font-size: 40px;
+  font-weight: 900;
+  margin: 10px 0;
+}
+#products .text p {
+  color: rgb(146, 144, 144);
+}
+#products .boxes {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+#products .boxes .box {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 5%;
+}
+#products .boxes .box .box-image {
+  width: 100%;
+}
+#products .boxes .box .box-image img {
+  width: 100%;
+}
+#products .boxes .box .box-text h6 {
+  font-size: 18px;
+  margin: 10px 0;
+}
+#products .boxes .box .box-text .icons span {
+  margin: 10px;
+}
+#products .boxes .box .box-text .btns {
+  font-size: 18px;
+  margin: 10px;
+}
+#products .boxes .box .box-text .btns button {
+  padding: 10px;
+}
+
+.top {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 570px;
+  margin: 0 auto;
+  font-size: 20px;
+  margin-bottom: 12px;
+  padding: 20px 20px;
+}
+.top .contact {
+  display: flex;
+  gap: 23px;
+}
+.top .contact i {
+  color: orangered;
+}
+
+.bottom {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 220px;
+  margin: 0 auto;
+  font-size: 15px;
+  background-color: white;
+  position: fixed;
+  padding: 20px 20px;
+}
+.bottom .icon {
+  display: none;
+}
+.bottom nav ul {
+  display: flex;
+  gap: 23px;
+  list-style: none;
+  margin-left: 124px;
+}
+.bottom nav ul a {
+  text-decoration: none;
+  color: black;
+}
+.bottom nav ul a:hover {
+  color: orangered;
+}
+
+@media screen and (min-width: 300px) and (max-width: 576px) {
+  .services_cards {
+    display: block;
+  }
+  .bottom .icon {
+    display: flex;
+  }
+  .bottom nav ul {
+    display: none;
+  }
+}
